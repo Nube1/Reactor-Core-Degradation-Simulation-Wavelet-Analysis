@@ -1,5 +1,18 @@
 # Reactor Core Degradation Simulation & Wavelet Analysis
 
+
+**GitHub Repository Topics**
+
+`python` `signal-processing` `wavelet-transform` `structural-health-monitoring` `simulation` `pywavelets` `nuclear-engineering` `data-visualization` `numpy` `predictive-maintenance` `shm`
+
+**SEO & Documentation Keywords**
+
+Python, Discrete Wavelet Transform, DWT, PyWavelets, Structural Health Monitoring, Reactor Core Simulation, Damage Detection, Matplotlib Visualization, Signal Degradation, Material Stress Analysis, Predictive Maintenance, Synthetic Data Generation.
+
+**Hashtags**
+
+#Python #SignalProcessing #Wavelets #DataScience #Engineering #Simulation #NuclearEngineering #PyWavelets #NumPy #StructuralHealthMonitoring
+
 This project simulates structural degradation in a hypothetical reactor core over time. It generates synthetic sensor signals representing various stress factors (thermal, corrosion, radiation) and applies **Discrete Wavelet Transform (DWT)** to quantify damage severity.
 
 ## 📋 Overview
